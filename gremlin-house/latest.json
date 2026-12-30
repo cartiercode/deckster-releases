@@ -1,0 +1,7 @@
+{
+  "version": "1.4.0",
+  "build": 6,
+  "sha256": "5c7af92741c534f901d0dc3d4dcb1c0331b9521587bd9eb7b6a29e70380dbbe4",
+  "url": "https://raw.githubusercontent.com/cartiercode/deckster-releases/main/gremlin-house/builds/DecksterGremlinHouse-6.zip.b64",
+  "notes": "First release of Deckster Gremlin House Edition."
+}

@@ -1,7 +1,7 @@
 {
-  "version": "1.2.0",
-  "build": 4,
-  "sha256": "f3794cc2f080d76b422a77b75f40b665f918f06d8c8f721134db349021fea9ee",
-  "url": "https://raw.githubusercontent.com/cartiercode/deckster-releases/main/builds/Deckster-4.zip.b64",
-  "notes": "Adds saved playlists. Your current songs are now in a playlist called Main."
+  "version": "1.4.0",
+  "build": 6,
+  "sha256": "d70c0cfef6f6ce70822bf15aaef1eff170f236c6b8b63bcca873cd9594741df8",
+  "url": "https://raw.githubusercontent.com/cartiercode/deckster-releases/main/builds/Deckster-6.zip.b64",
+  "notes": "Adds seven premium skins under View > Skin, signed updates, and security and stability fixes."
 }

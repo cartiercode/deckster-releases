@@ -1,7 +1,7 @@
 {
-  "version": "1.1.0",
-  "build": 3,
-  "sha256": "0b2b0b4d8d8536e6cc4d091d453c78bd31c1eeb91f91dc531931dcd226842445",
-  "url": "https://raw.githubusercontent.com/cartiercode/deckster-releases/main/builds/Deckster-3.zip.b64",
-  "notes": "Adds smart shuffle, crossfade, and in-app updates."
+  "version": "1.2.0",
+  "build": 4,
+  "sha256": "f3794cc2f080d76b422a77b75f40b665f918f06d8c8f721134db349021fea9ee",
+  "url": "https://raw.githubusercontent.com/cartiercode/deckster-releases/main/builds/Deckster-4.zip.b64",
+  "notes": "Adds saved playlists. Your current songs are now in a playlist called Main."
 }

@@ -1,7 +1,7 @@
 {
-  "version": "1.4.0",
-  "build": 6,
-  "sha256": "d70c0cfef6f6ce70822bf15aaef1eff170f236c6b8b63bcca873cd9594741df8",
-  "url": "https://raw.githubusercontent.com/cartiercode/deckster-releases/main/builds/Deckster-6.zip.b64",
-  "notes": "Adds seven premium skins under View > Skin, signed updates, and security and stability fixes."
+  "version": "1.4.1",
+  "build": 7,
+  "sha256": "e5ec07befdcb2b2514038ff98655713740cee0b0c18be7487f11f4c9d699cd31",
+  "url": "https://raw.githubusercontent.com/cartiercode/deckster-releases/main/builds/Deckster-7.zip.b64",
+  "notes": "Adds a mute button that remembers the previous volume, hover help on the controls, a SKIN button in the window, drag-to-reorder playlists, and clearer visualizer labels: BARS, WAVE, and BARS+WAVE."
 }
